@@ -13,7 +13,7 @@ select category as ten_danh_muc,
 from products
 group by category;
 
--- khách hàng chi tiêu trên 500000
+-- khách hàng chi tiêu trên 5000000
 select c.full_name as ten_khach,
        sum(od.total_price) as tong_tien
 from customers c
